@@ -12,7 +12,8 @@ def fetch_csi_930955_list(limit_days: int = 20) -> list:
         print("🚀 开始通过 AkShare 接口抓取中证红利低波 100 估值指标...")
         
         # 🎯 核心：直接调用中证指数历史指标接口
-        df_index = ak.stock_zh_index_value_csindex(symbol="930955")
+        fetch_index_value = getattr(ak, "index_value_csindex", None) or ak.stock_zh_index_value_csindex
+        df_index = fetch_index_value(symbol="930955")
         
         if df_index.empty:
             print("⚠️ 接口返回的红利低波指数数据为空！")

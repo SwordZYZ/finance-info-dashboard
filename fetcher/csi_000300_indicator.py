@@ -28,12 +28,14 @@ def fetch_csi_000300_valuation(years_back: int = 10) -> dict:
     
     try:
         # 📢 维度一：拉取大盘经典行情接口（天然自带 10 年全量 PE TTM，极其稳定）
-        df_hist = ak.stock_zh_index_hist_csindex(
+        fetch_index_hist = getattr(ak, "index_hist_csindex", None) or ak.stock_zh_index_hist_csindex
+        df_hist = fetch_index_hist(
             symbol="000300", start_date=start_date_str, end_date=end_date_str
         )
         
         # 📢 维度二：拉取估值指标接口（中证网关限制，通常只下发最近 1-2 年数据）
-        df_value_raw = ak.stock_zh_index_value_csindex(symbol="000300")
+        fetch_index_value = getattr(ak, "index_value_csindex", None) or ak.stock_zh_index_value_csindex
+        df_value_raw = fetch_index_value(symbol="000300")
         
         if df_hist.empty:
             print("❌ 错误：中证官网 K 线历史接口返回空数据，无法计算百分位。")
