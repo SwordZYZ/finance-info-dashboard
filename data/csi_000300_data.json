@@ -1,23 +1,16 @@
 {
   "summary": {
-    "update_date": 20261204,
-    "close": 4005.79,
-    "current_pe_ttm": 13.13,
-    "current_pe_lyr2": 15.08,
-    "current_dp2": 2.68,
-    "percentile_1y": 12.4,
-    "percentile_3y": 58.13,
-    "percentile_5y": 69.09,
-    "percentile_10y": 49.26
+    "update_date": 20261207,
+    "close": 3994.11,
+    "current_pe_ttm": 13.11,
+    "current_pe_lyr2": 15.04,
+    "current_dp2": 2.69,
+    "percentile_1y": 11.57,
+    "percentile_3y": 57.3,
+    "percentile_5y": 68.6,
+    "percentile_10y": 48.84
   },
   "history": [
-    {
-      "date": 20161208,
-      "close": 3470.14,
-      "pe_ttm": 13.88,
-      "pe_lyr2": null,
-      "dp2": null
-    },
     {
       "date": 20161209,
       "close": 3493.7,
@@ -16857,8 +16850,8 @@
       "date": 20261109,
       "close": 4056.11,
       "pe_ttm": 13.17,
-      "pe_lyr2": 15.25,
-      "dp2": 2.68
+      "pe_lyr2": null,
+      "dp2": null
     },
     {
       "date": 20261110,
@@ -16992,6 +16985,13 @@
       "pe_ttm": 13.13,
       "pe_lyr2": 15.08,
       "dp2": 2.68
+    },
+    {
+      "date": 20261207,
+      "close": 3994.11,
+      "pe_ttm": 13.11,
+      "pe_lyr2": 15.04,
+      "dp2": 2.69
     }
   ]
 }
