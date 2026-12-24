@@ -12,13 +12,6 @@
   },
   "history": [
     {
-      "date": 20161225,
-      "close": 3322.4,
-      "pe_ttm": 13.68,
-      "pe_lyr2": null,
-      "dp2": null
-    },
-    {
       "date": 20161226,
       "close": 3322.4,
       "pe_ttm": 13.68,
@@ -16871,8 +16864,8 @@
       "date": 20261126,
       "close": 3900.55,
       "pe_ttm": 12.94,
-      "pe_lyr2": 14.69,
-      "dp2": 2.79
+      "pe_lyr2": null,
+      "dp2": null
     },
     {
       "date": 20261127,
